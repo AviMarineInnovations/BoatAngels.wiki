@@ -1,2 +1,2 @@
 1. Clone the code
-2. Go to [Firebase](https://console.firebase.google.com/) and get a google-services.json file and put it inside the app folder. [Guide](https://support.google.com/firebase/answer/7015592?authuser=0) to generating google-services.json file
+2. Go to [Firebase](https://console.firebase.google.com/) select\create your project, get a google-services.json file and put it inside the app folder. [Guide](https://support.google.com/firebase/answer/7015592?authuser=0) to generating google-services.json file
