@@ -9,5 +9,6 @@
    This allows to have different DB for different flavor of the app.
 4. to choose the required flavor:
 
+[[images/flavours.png]]
 
 
