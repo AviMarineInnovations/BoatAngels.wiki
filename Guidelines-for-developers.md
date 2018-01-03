@@ -1,6 +1,6 @@
 ## development process
 * each push to master will be reviewed by a peer. We will use the pull request on shared repository method as described [here](https://yangsu.github.io/pull-request-tutorial/)
-* the code will be written according to Android studio standard style guide.
+* the code will be written according to Android studio standard style guide - https://google.github.io/styleguide/javaguide.html.
 * The code will contain no errors or warnings
 
 ## Architecture
