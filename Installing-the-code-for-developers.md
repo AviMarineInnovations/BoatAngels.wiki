@@ -22,4 +22,11 @@ Where YOUR_ID is the app id obtained [here](http://www.openweathermap.com/appid#
 
 [[images/flavours.png]]
 
+6.Doorbell API_KEY-  add to a keys.xml file in \res\values this lines:
+
+`<?xml version="1.0" encoding="utf-8"?>
+ <resources>
+   <string name="DOORBELL">YOUR_ID</string>
+ </resources>`
+
 
