@@ -31,14 +31,10 @@ where YOUR_ID should be replaced by the AppKey obtained in the link above.
 
 At the end of this section, your keys.xml file should look like this:
 
-` <?xml version="1.0" encoding="utf-8"?>
-
+`<?xml version="1.0" encoding="utf-8"?>
  <resources>
-
  <string name="OPENWEATHERMAPAPPID">YOUR_ID</string> 
-
  <string name="DOORBELL">YOUR_ID</string> 
-
  </resources>`
 
 
