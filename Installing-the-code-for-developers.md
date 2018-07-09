@@ -23,13 +23,13 @@ Where YOUR_ID is the app id obtained [here](http://www.openweathermap.com/appid#
 [[images/flavours.png]]
 
 6.Doorbell API_KEY- 
-Open a Doorbell.io account. Go to [Android installation guide](https://doorbell.io/applications/7914/setup#install) and get the Appkey. Add the line below to the \res\values\keys.xml file, into the resources element (you already have from paragraph 3) :
+Open a Doorbell.io account. Go to [Android installation guide](https://doorbell.io/applications/7914/setup#install) and get the Appkey. Add the line below to the \res\values\keys.xml file, into the resources element (you already have from section 3) :
 
    `<string name="DOORBELL">YOUR_ID</string>`
 
 where YOUR_ID should be replaced by the AppKey obtained in the link above.
 
-At the end of this paragraph, your keys.xml file should looks like this:
+At the end of this section, your keys.xml file should look like this:
 
 `<?xml version="1.0" encoding="utf-8"?>
  <resources>
