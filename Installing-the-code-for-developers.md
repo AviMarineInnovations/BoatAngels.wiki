@@ -1,6 +1,6 @@
 1. Clone the code
 2. Go to [Firebase](https://console.firebase.google.com/) select\create your project, get a google-services.json file and put it inside the app folder. [Guide](https://support.google.com/firebase/answer/7015592?authuser=0) to generating google-services.json file
-3. In Firebase enable the authentication options of Email and Google. Also enable the Firestore DB.
+3. In [Firebase console](https://console.firebase.google.com/) enable the authentication options of Email and Google. Also enable the Firestore DB.
 4. openweathermap Appid - create a file named keys.xml in \res\values folder. add the following to the file:
 
 `<?xml version="1.0" encoding="utf-8"?>
